@@ -1,0 +1,10 @@
+{
+ "kind": "mie_map",
+ "tissue": "muscle",
+ "rmin_m": 0.001,
+ "rmax_m": 0.05,
+ "nrad": 12,
+ "fmin_hz": 100000000.0,
+ "fmax_hz": 10000000000.0,
+ "nfreq": 6
+}

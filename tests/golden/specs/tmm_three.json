@@ -1,0 +1,29 @@
+{
+ "kind": "tmm_sweep",
+ "layers": [
+  [
+   "skin_wet",
+   0.0012
+  ],
+  [
+   "fat_not_infiltrated",
+   0.008
+  ],
+  [
+   "muscle",
+   0.02
+  ]
+ ],
+ "last": "muscle",
+ "fmin_hz": 600000000.0,
+ "fmax_hz": 60000000000.0,
+ "nfreq": 9,
+ "angles_deg": [
+  0.0,
+  60.0
+ ],
+ "pols": [
+  "TM",
+  "TE"
+ ]
+}

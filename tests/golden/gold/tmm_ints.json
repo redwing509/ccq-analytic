@@ -1,0 +1,42 @@
+{
+ "spec": {
+  "kind": "tmm_sweep",
+  "layers": [
+   [
+    "skin_wet",
+    0.001
+   ],
+   [
+    "fat_infiltrated",
+    0.01
+   ]
+  ],
+  "last": "muscle",
+  "fmin_hz": 100000000,
+  "fmax_hz": 60000000000.0,
+  "nfreq": 7,
+  "angles_deg": [
+   0,
+   30,
+   45
+  ],
+  "pols": [
+   "TE",
+   "TM"
+  ]
+ },
+ "result": {
+  "csv": "tmm_ints.csv",
+  "rows": 42,
+  "max_peak_sar": 2.4624721418753306,
+  "max_peak_sar_at": [
+   60000000000.0,
+   0,
+   "TE"
+  ],
+  "max_balance_err": 6.661338147750939e-16
+ },
+ "elapsed_s": 0.2,
+ "host": "mail",
+ "note": "MODEL-ONLY. Not a medical claim. Citation check required before any report use."
+}

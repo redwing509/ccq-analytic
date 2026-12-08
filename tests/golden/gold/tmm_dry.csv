@@ -1,0 +1,2 @@
+freq_hz,angle_deg,pol,R,abs_skin_dry_1.5mm,abs_fat_not_infiltrated_0.0125mm,into_skin_wet,peak_sar_w_kg_per_w_m2,peak_depth_m,surface_sar_w_kg_per_w_m2,balance_err,integral_err
+2400000000.0,10,TE,0.5478653243699841,0.05315392249634741,2.9112420365350373e-05,0.39895164071330325,0.03785954525850557,0.0,0.03785954525850557,1.6653345369377348e-16,7.86148316058281e-08

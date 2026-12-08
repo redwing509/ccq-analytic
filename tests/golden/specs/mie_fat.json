@@ -1,0 +1,10 @@
+{
+ "kind": "mie_map",
+ "tissue": "fat_infiltrated",
+ "rmin_m": 0.002,
+ "rmax_m": 0.1,
+ "nrad": 3,
+ "fmin_hz": 300000000.0,
+ "fmax_hz": 60000000000.0,
+ "nfreq": 4
+}

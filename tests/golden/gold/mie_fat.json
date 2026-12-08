@@ -1,0 +1,33 @@
+{
+ "spec": {
+  "kind": "mie_map",
+  "tissue": "fat_infiltrated",
+  "rmin_m": 0.002,
+  "rmax_m": 0.1,
+  "nrad": 3,
+  "fmin_hz": 300000000.0,
+  "fmax_hz": 60000000000.0,
+  "nfreq": 4
+ },
+ "result": {
+  "csv": "mie_fat.csv",
+  "rows": 12,
+  "peak_freq_by_radius": {
+   "0.0020": [
+    60000000000.0,
+    0.5913859536062094
+   ],
+   "0.0141": [
+    10259855680.060173,
+    0.06997145583644263
+   ],
+   "0.1000": [
+    1754410642.9277227,
+    0.008800624062597821
+   ]
+  }
+ },
+ "elapsed_s": 0.2,
+ "host": "mail",
+ "note": "MODEL-ONLY. Not a medical claim. Citation check required before any report use."
+}

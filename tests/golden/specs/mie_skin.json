@@ -1,0 +1,10 @@
+{
+ "kind": "mie_map",
+ "tissue": "skin_wet",
+ "rmin_m": 0.0005,
+ "rmax_m": 0.03,
+ "nrad": 25,
+ "fmin_hz": 1000000000.0,
+ "fmax_hz": 30000000000.0,
+ "nfreq": 2
+}

@@ -1,0 +1,26 @@
+{
+ "kind": "mc_uncertainty",
+ "layers": [
+  [
+   "skin_wet",
+   0.0012
+  ],
+  [
+   "fat_not_infiltrated",
+   0.008
+  ],
+  [
+   "muscle",
+   0.02
+  ]
+ ],
+ "last": "muscle",
+ "fmin_hz": 1000000000.0,
+ "fmax_hz": 10000000000.0,
+ "nfreq": 3,
+ "samples": 25,
+ "rel_sd": 0.05,
+ "thick_sd": 0.1,
+ "seed": 7,
+ "angle_deg": 30
+}

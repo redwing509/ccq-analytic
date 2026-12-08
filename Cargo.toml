@@ -1,0 +1,10 @@
+[package]
+name = "ccq-analytic"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.89"
+license = "MIT"
+description = "Rust port of the analytic solvers of ccq (cancer-compute): layered transfer-matrix SAR, Cole-Cole tissue model, Mie / layered Mie, Monte Carlo uncertainty"
+
+[profile.dev]
+opt-level = 2

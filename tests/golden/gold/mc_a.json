@@ -1,0 +1,33 @@
+{
+ "spec": {
+  "kind": "mc_uncertainty",
+  "layers": [
+   [
+    "skin_wet",
+    0.001
+   ],
+   [
+    "fat_not_infiltrated",
+    0.01
+   ]
+  ],
+  "last": "muscle",
+  "fmin_hz": 600000000.0,
+  "fmax_hz": 60000000000.0,
+  "nfreq": 4,
+  "samples": 40,
+  "rel_sd": 0.1,
+  "thick_sd": 0.2,
+  "seed": 123456789,
+  "pol": "TE",
+  "angle_deg": 0.0
+ },
+ "result": {
+  "csv": "mc_a.csv",
+  "freqs": 4,
+  "samples_per_freq": 40
+ },
+ "elapsed_s": 0.3,
+ "host": "mail",
+ "note": "MODEL-ONLY. Not a medical claim. Citation check required before any report use."
+}
